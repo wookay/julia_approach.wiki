@@ -6,3 +6,18 @@
     closely compacted in substance.
     "dense volcanic rock"
 
+
+
+    # bottom - 기초, 뿌리
+    the lowest point or part.
+    "the bottom of the page"
+
+
+    # abstract
+    existing in thought or as an idea but not having a physical or concrete existence.
+    "abstract concepts such as love or beauty"
+
+    # concrete
+    existing in a material or physical form; real or solid; not abstract.
+    "concrete objects like stones"
+
